@@ -1,0 +1,28 @@
+<%- include("../partials/header") %>
+
+<main class="container">
+  <h2>Student Page</h2>
+
+  <table class="student-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Roll No</th>
+        <th>Course</th>
+        <th>Batch</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% students.forEach(student => { %>
+        <tr>
+          <td><%= student.name %></td>
+          <td><%= student.rollNo %></td>
+          <td><%= student.course %></td>
+          <td><%= student.batch %></td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</main>
+
+<%- include("../partials/footer") %>

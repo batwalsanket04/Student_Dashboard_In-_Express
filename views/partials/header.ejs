@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <h1 class="logo">My Website</h1>
+    <ul>
+      <li><a href="/" class="<%= title === 'Home' ? 'active' : '' %>">Home</a></li>
+      <li><a href="/student" class="<%= title === 'Student Page' ? 'active' : '' %>">Student</a></li>
+      <li><a href="/contact" class="<%= title === 'Contact Page' ? 'active' : '' %>">Contact</a></li>
+    </ul>
+  </nav>
